@@ -1,0 +1,6 @@
+{
+  "name": "Chess Openings Academy",
+  "description": "An interactive luxury dark-mode academy for mastering chess openings with animated 2D and sculpted 3D boards, spaced repetition drills, and a code-free CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
